@@ -7,8 +7,13 @@
 <style>
   body { font-family: sans-serif; margin: 2rem; background: #fff8e7; color: #333; }
   h1 { color: #b8860b; }
-  .rings { display: flex; gap: 1rem; list-style: none; padding: 0; }
+  .rings { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; list-style: none; padding: 0; }
   .rings li { border: 3px solid #d4af37; border-radius: 50%; width: 5rem; height: 5rem; display: flex; align-items: center; justify-content: center; background: #fff; }
+  @media (max-width: 600px) {
+    body { margin: 1rem; }
+    .rings { justify-content: center; }
+    .rings li { width: 4rem; height: 4rem; }
+  }
 </style>
 </head>
 <body>
@@ -23,5 +28,6 @@
   <li>金环五</li>
 </ul>
 <p>Five Golden Rings countdown: 15 days until Christmas.</p>
+<p>移动端已修复：小屏幕下金环自动换行、居中对齐，不再溢出。</p>
 </body>
 </html>
